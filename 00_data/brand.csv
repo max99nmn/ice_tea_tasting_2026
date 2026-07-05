@@ -1,39 +1,39 @@
-brand,discounter,store_brand,store
-Lipton,FALSE,FALSE,
-Pfanner,FALSE,FALSE,
-Elisabethen Quelle,FALSE,FALSE,
-Captains Tea,TRUE,TRUE,Netto
-Herzstücke,FALSE,TRUE,Edeka
-Freeway,TRUE,TRUE,Lidl
-Teinacher,FALSE,FALSE,
-Mayfair,TRUE,TRUE,Penny
-K-Gold Edition,FALSE,TRUE,Kaufland
-Flirtea,TRUE,TRUE,Aldi
-Bratee,FALSE,FALSE,
-Ai Tea,FALSE,FALSE,
-Possibilitea,FALSE,FALSE,
-Ja!,TRUE,TRUE,Rewe
-K Classic,TRUE,TRUE,Kaufland
-Durstlöscher,FALSE,FALSE,
-Rauch,FALSE,FALSE,
-Elephant Bay,FALSE,FALSE,
-Valensina,FALSE,FALSE,
-Arizona,FALSE,FALSE,
-Oettinger,FALSE,FALSE,
-mein T,FALSE,FALSE,
-Jana,FALSE,FALSE,
-Jeden Tag,TRUE,TRUE,Markant Gruppe
-Volvic,FALSE,FALSE,
-Trade Island,FALSE,FALSE,
-Krüger,FALSE,FALSE,
-Teekanne,FALSE,FALSE,
-Beste Wahl,FALSE,TRUE,Rewe
-Tegut... Bio,FALSE,TRUE,Tegut
-Adelholzener Active Fresh,FALSE,FALSE,
-Gut & Günstig,TRUE,TRUE,Edeka
-Bionade,FALSE,FALSE,
-Lord Nelson,TRUE,TRUE,Lidl
-No Suga,FALSE,FALSE,
-Comet,TRUE,TRUE,Penny
-Robby Bubble,FALSE,FALSE,
-Fuze Tea,FALSE,FALSE,
+brand,discounter,store_brand,store,core_business
+Lipton,FALSE,FALSE,,Ice Tea
+Pfanner,FALSE,FALSE,,Ice Tea
+Elisabethen Quelle,FALSE,FALSE,,Water
+Captains Tea,TRUE,TRUE,Netto,
+Herzstücke,FALSE,TRUE,Edeka,
+Freeway,TRUE,TRUE,Lidl,
+Teinacher,FALSE,FALSE,,Water
+Mayfair,TRUE,TRUE,Penny,
+K-Gold Edition,FALSE,TRUE,Kaufland,
+Flirtea,TRUE,TRUE,Aldi,
+Bratee,FALSE,FALSE,,Influencer Brand
+Ai Tea,FALSE,FALSE,,Ice Tea
+Possibilitea,FALSE,FALSE,,Ice Tea
+Ja!,TRUE,TRUE,Rewe,
+K Classic,TRUE,TRUE,Kaufland,
+Durstlöscher,FALSE,FALSE,,Soft Drink
+Rauch,FALSE,FALSE,,Juice
+Elephant Bay,FALSE,FALSE,,Soft Drink
+Valensina,FALSE,FALSE,,Juice
+Arizona,FALSE,FALSE,,Ice Tea
+Oettinger,FALSE,FALSE,,Beer
+mein T,FALSE,FALSE,,Ice Tea
+Jana,FALSE,FALSE,,Water
+Jeden Tag,TRUE,TRUE,Markant Gruppe,
+Volvic,FALSE,FALSE,,Water
+Trade Island,FALSE,FALSE,,Ice Tea
+Krüger,FALSE,FALSE,,Tea
+Teekanne,FALSE,FALSE,,Tea
+Beste Wahl,FALSE,TRUE,Rewe,
+Tegut... Bio,FALSE,TRUE,Tegut,
+Adelholzener Active Fresh,FALSE,FALSE,,Water
+Gut & Günstig,TRUE,TRUE,Edeka,
+Bionade,FALSE,FALSE,,Soft Drink
+Lord Nelson,TRUE,TRUE,Lidl,
+No Suga,FALSE,FALSE,,Ice Tea
+Comet,TRUE,TRUE,Penny,
+Robby Bubble,FALSE,FALSE,,Party Drink
+Fuze Tea,FALSE,FALSE,,Ice Tea
